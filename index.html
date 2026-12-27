@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Política de Privacidade oficial do aplicativo Auto Connect (br.autoconnect.app).">
+<title>Política de Privacidade — Auto Connect</title>
+<style>
+  :root { --bg:#f4f6f9; --card:#ffffff; --text:#1d2433; --muted:#5b6577; --accent:#0b5cad; --accent2:#0e7c66; --line:#e3e8ef; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f141c; --card:#171e29; --text:#e7ecf3; --muted:#a3adbd; --accent:#5aa9f0; --accent2:#4cc4a8; --line:#26303f; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.65; }
+  header { background:linear-gradient(135deg,#0b5cad,#0e7c66); color:#fff; padding:40px 20px 36px; }
+  .wrap { max-width:860px; margin:0 auto; }
+  header h1 { margin:0 0 6px; font-size:1.9rem; }
+  header p { margin:4px 0; opacity:.95; }
+  main { padding:24px 16px 40px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px 22px; margin:0 0 16px; }
+  h2 { font-size:1.2rem; margin:0 0 10px; color:var(--accent); }
+  p, li { font-size:1rem; }
+  ul { padding-left:1.2rem; margin:6px 0; }
+  .summary { border-left:5px solid var(--accent2); }
+  a { color:var(--accent); }
+  footer { color:var(--muted); font-size:.92rem; padding:10px 16px 40px; }
+  footer .en { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 22px; }
+  footer h2 { font-size:1.05rem; }
+  .meta { font-size:.95rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Política de Privacidade — Auto Connect</h1>
+    <p>Aplicativo <strong>Auto Connect</strong> (<code>br.autoconnect.app</code>), versão 1.0.5</p>
+    <p class="meta">Desenvolvedor: Josimar Silva · Contato: <a href="mailto:josimarsilva.bi@gmail.com" style="color:#fff">josimarsilva.bi@gmail.com</a></p>
+    <p class="meta">Data de vigência: 27 de dezembro de 2026</p>
+  </div>
+</header>
+<main class="wrap">
+
+  <section class="summary">
+    <h2>Resumo</h2>
+    <p>O Auto Connect foi projetado para funcionar no seu dispositivo. O desenvolvedor <strong>não mantém servidores próprios</strong>: o aplicativo não coleta, não vende e não compartilha seus dados pessoais em servidores do desenvolvedor. Seus dados ficam armazenados localmente no celular, e só saem dele quando você mesmo vincula ou usa um serviço externo, conforme descrito abaixo.</p>
+  </section>
+
+  <section>
+    <h2>1. Quem somos</h2>
+    <p>Esta política se aplica ao aplicativo Auto Connect (<code>br.autoconnect.app</code>), desenvolvido por Josimar Silva. Para dúvidas sobre privacidade, escreva para <a href="mailto:josimarsilva.bi@gmail.com">josimarsilva.bi@gmail.com</a>.</p>
+  </section>
+
+  <section>
+    <h2>2. Localização (GPS)</h2>
+    <p>A localização é usada <strong>localmente no dispositivo</strong>, inclusive em segundo plano durante a condução quando o monitoramento de radares está ativo, para:</p>
+    <ul>
+      <li>exibir o velocímetro e a velocidade atual;</li>
+      <li>calcular a distância até radares e emitir alertas no celular, no Android Auto e no relógio Wear OS.</li>
+    </ul>
+    <p>A localização <strong>não é enviada a servidores do desenvolvedor</strong>. Algumas funções opcionais consultam serviços públicos de terceiros usando coordenadas aproximadas ou o destino informado por você (veja a seção 6).</p>
+  </section>
+
+  <section>
+    <h2>3. Bluetooth e telemetria OBD-II (ELM327)</h2>
+    <p>O aplicativo se conecta por Bluetooth ao adaptador OBD-II (ELM327) do veículo para ler dados de telemetria (como velocidade, rotação, temperatura e códigos de falha). A leitura é <strong>somente leitura</strong>: o aplicativo nunca apaga códigos de falha do veículo.</p>
+    <p>O número do chassi (VIN), quando lido, <strong>permanece exclusivamente no celular</strong> e é filtrado antes de qualquer envio ao relógio.</p>
+  </section>
+
+  <section>
+    <h2>4. Home Assistant (opcional)</h2>
+    <p>Se você vincular o seu próprio Home Assistant, os dados de telemetria que você configurar são enviados <strong>diretamente, via HTTPS, para a instância de Home Assistant do próprio usuário</strong>, usando o endereço e o token que você informar. O desenvolvedor não recebe esses dados.</p>
+    <p>A aba de IA utiliza <strong>exclusivamente o agente de conversa do Home Assistant do próprio usuário</strong>. O aplicativo não possui chaves nem contas de IA embutidas.</p>
+  </section>
+
+  <section>
+    <h2>5. Acesso a notificações (opcional)</h2>
+    <p>Se você conceder o acesso a notificações, ele é usado apenas para exibir avisos de navegação (Google Maps/Waze) no painel do Android Auto e informações da mídia em reprodução. <strong>Nenhuma notificação é gravada ou transmitida</strong> pelo aplicativo.</p>
+  </section>
+
+  <section>
+    <h2>6. Base de radares e serviços públicos</h2>
+    <ul>
+      <li><strong>Base de radares:</strong> o aplicativo inclui uma base aberta (OpenStreetMap, licença ODbL, e ANTT – Dados Abertos). A atualização dessa base consulta essas fontes públicas (OpenStreetMap via Overpass API e ANTT) para baixar os radares do Brasil, sem enviar sua identificação.</li>
+      <li><strong>Importação opcional:</strong> você pode importar arquivos fornecidos por você mesmo (por exemplo, CSV/GPX/KML baixados do MapaRadar). Esses arquivos são processados no dispositivo.</li>
+      <li><strong>Consultas públicas opcionais:</strong> clima (Open-Meteo), cotações (AwesomeAPI), preços de combustível (ANP – Dados Abertos), locais próximos e rotas (OpenStreetMap: Overpass, Nominatim e OSRM) e streams públicos de rádio HTTPS. Quando a função depende do local ou do destino (clima, locais próximos, rotas), são enviadas coordenadas aproximadas ou o texto do destino informado por você. Essas consultas <strong>não incluem identificação pessoal</strong>, nome, e-mail ou conta.</li>
+    </ul>
+    <p>Esses serviços de terceiros podem registrar dados técnicos da conexão, como o endereço IP, conforme as políticas de privacidade de cada um.</p>
+  </section>
+
+  <section>
+    <h2>7. Microfone e voz</h2>
+    <p>A permissão de microfone é usada apenas, e de forma opcional, para o equalizador visual em tempo real do player de mídia; o áudio não é gravado nem enviado. Os comandos por voz usam o reconhecimento de voz do Google instalado no aparelho, que devolve ao aplicativo apenas o texto reconhecido.</p>
+  </section>
+
+  <section>
+    <h2>8. Compras no aplicativo</h2>
+    <p>As compras no aplicativo são processadas <strong>exclusivamente pelo Google Play Billing</strong>. O aplicativo não coleta nem acessa dados bancários ou de cartão.</p>
+  </section>
+
+  <section>
+    <h2>9. Sem anúncios e sem dados de saúde</h2>
+    <p>O aplicativo <strong>não exibe anúncios</strong>, <strong>não usa o ID de publicidade</strong> e <strong>não coleta dados de saúde</strong>.</p>
+  </section>
+
+  <section>
+    <h2>10. Armazenamento e segurança</h2>
+    <p>Configurações, entidades da Casa, rádios cadastradas, base de radares, histórico de viagens e dados do veículo ficam armazenados localmente no dispositivo. O backup automático do Android está desativado para o aplicativo.</p>
+  </section>
+
+  <section>
+    <h2>11. Seus direitos e exclusão de dados (LGPD)</h2>
+    <p>Nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você pode solicitar confirmação, acesso, correção ou exclusão de dados. Como todos os dados ficam armazenados localmente no dispositivo, você pode apagá-los a qualquer momento nas configurações do aplicativo (limpar dados/armazenamento) ou desinstalando o aplicativo. Você também pode entrar em contato pelo e-mail <a href="mailto:josimarsilva.bi@gmail.com">josimarsilva.bi@gmail.com</a>.</p>
+  </section>
+
+  <section>
+    <h2>12. Crianças</h2>
+    <p>O aplicativo é destinado a maiores de 18 anos e não é direcionado a crianças.</p>
+  </section>
+
+  <section>
+    <h2>13. Alterações desta política</h2>
+    <p>Esta política pode ser atualizada. A versão vigente estará sempre publicada nesta página, com a data de vigência atualizada.</p>
+  </section>
+
+  <section>
+    <h2>14. Contato</h2>
+    <p>Josimar Silva — <a href="mailto:josimarsilva.bi@gmail.com">josimarsilva.bi@gmail.com</a></p>
+  </section>
+
+</main>
+<footer>
+  <div class="wrap en" lang="en">
+    <h2>Summary in English</h2>
+    <p>This is the official Privacy Policy of the Auto Connect app (<code>br.autoconnect.app</code>), developed by Josimar Silva (contact: <a href="mailto:josimarsilva.bi@gmail.com">josimarsilva.bi@gmail.com</a>), effective December 27, 2026. The developer operates no servers of its own: the app does not collect, sell or share personal data on developer servers. Location (GPS), Bluetooth OBD-II telemetry (read-only; the VIN stays on the phone and is filtered before anything is sent to the watch) and settings are processed locally on the device. If you link your own Home Assistant, configured telemetry and AI conversation requests go directly over HTTPS to your own Home Assistant; the app has no embedded AI keys or accounts. Optional notification access is used only to show Google Maps/Waze navigation alerts on Android Auto and media information; notifications are not stored or transmitted. Optional public queries (weather, quotes, fuel prices, nearby places and routes, radio streams, radar database updates) carry no personal identification. Purchases are handled only by Google Play Billing. The app shows no ads, does not use the advertising ID and collects no health data. All data is stored locally and can be deleted in the app settings or by uninstalling the app.</p>
+  </div>
+</footer>
+</body>
+</html>
